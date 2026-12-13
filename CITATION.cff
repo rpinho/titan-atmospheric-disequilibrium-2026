@@ -3,6 +3,7 @@ message: "If you use this software, data bundle, or analysis, please cite it as 
 title: "Titan Atmospheric Disequilibrium Reanalysis (2026): Marginalizing Eddy Diffusion and Cold-Trap Condensation in H2, C2H2, and C2H6 Vertical Profiles"
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.25161034"
 date-released: "2026-12-13"
 authors:
   - family-names: "Pinho"

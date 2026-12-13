@@ -1,5 +1,7 @@
 # Titan Atmospheric Disequilibrium Reanalysis (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25161034.svg)](https://doi.org/10.5281/zenodo.25161034)
+
 Independent, pre-registered multi-model Bayesian reanalysis of Titan's atmospheric $\text{H}_2$, $\text{C}_2\text{H}_2$ (acetylene), and $\text{C}_2\text{H}_6$ (ethane) vertical profiles from Cassini (CIRS, INMS, UVIS) and Huygens (HASI, GCMS), testing the catalytic/biological surface-sink hypothesis (McKay & Smith 2005; Strobel 2010; Clark et al. 2010).
 
 ## Key Findings
@@ -83,6 +85,14 @@ python -m src.run_controls
 - **Original biosignature & transport literature:** McKay & Smith (2005), Strobel (2010), Clark et al. (2010), Wilson & Atreya (2004), Lavvas et al. (2008), Krasnopolsky (2009), Vuitton et al. (2019).
 
 ---
+
+## Citation
+
+If you use this software, data bundle, or analysis, please cite:
+
+> Pinho, R. (2026). *Titan Atmospheric Disequilibrium Reanalysis (2026): Marginalizing Eddy Diffusion and Cold-Trap Condensation in H2, C2H2, and C2H6 Vertical Profiles* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25161034 (Concept DOI: https://doi.org/10.5281/zenodo.25161033)
+
+Machine-readable citation metadata is provided in [`CITATION.cff`](CITATION.cff).
 
 ## Authorship & AI-Assistance Disclosure
 

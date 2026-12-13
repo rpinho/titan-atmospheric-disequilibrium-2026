@@ -1,6 +1,7 @@
 # LAUNCH_FACTS.md — Canonical Verified Numbers & Claim Boundaries
 
 **Repository:** `https://github.com/rpinho/titan-atmospheric-disequilibrium-2026`  
+**Zenodo DOI (v1.0.0):** `https://doi.org/10.5281/zenodo.25161034` (Concept DOI: `https://doi.org/10.5281/zenodo.25161033`; Record: `https://zenodo.org/records/25161034`)  
 **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)  
 **Referee Status:** Blind `CLEAN_ROOM` R2 `ACCEPT` (all R1 1 FATAL + 4 MINOR items resolved and regression-tested; `12/12` pytest passing; `max_diff = 0.000e+00` bit-for-bit reproduction).  
 **Disclosure:** Directed by Ricardo Pinho; analysis and independent blind CLEAN_ROOM refereeing performed by AI agents; numbers reproduced bit-for-bit from a fresh clone. Not externally peer-reviewed.

@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, data bundle, or analysis, please cite it as below."
+title: "Titan Atmospheric Disequilibrium Reanalysis (2026): Marginalizing Eddy Diffusion and Cold-Trap Condensation in H2, C2H2, and C2H6 Vertical Profiles"
+type: software
+version: "1.0.0"
+date-released: "2026-12-13"
+authors:
+  - family-names: "Pinho"
+    given-names: "Ricardo"
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/titan-atmospheric-disequilibrium-2026"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - Titan
+  - astrobiology
+  - biosignatures
+  - atmospheric disequilibrium
+  - Cassini-Huygens
+  - Bayesian model comparison
+  - eddy diffusion
+  - hydrogen
+  - acetylene
+  - ethane
+abstract: >-
+  Independent multi-model Bayesian reanalysis of Cassini (CIRS, INMS, UVIS) and
+  Huygens (HASI, GCMS) vertical profiles of H2, C2H2, and C2H6 in Titan's
+  atmosphere, testing the surface-sink biosignature hypothesis (McKay & Smith
+  2005; Strobel 2010; Clark et al. 2010). Once eddy-diffusivity K_zz(z)
+  uncertainty, tropopause cold-trap condensation, and cross-instrument
+  calibration offsets are marginalized, there is no statistically significant
+  evidence for a surface sink in H2 (ln B10 = -0.344, u95 < 3.37e10 cm^-2 s^-1),
+  C2H2 (ln B10 = -8.021, u95 < 1.54e7 cm^-2 s^-1), or C2H6 (ln B10 = -2.444,
+  u95 < 3.46e9 cm^-2 s^-1). Fixing K_zz high (log10 K0 = 5.0) reproduces
+  Strobel (2010)'s apparent downward flux (~1.31-1.42e10 cm^-2 s^-1,
+  ln B10 = +183.15), demonstrating that the apparent biosignature is conditional
+  on a fixed high-homopause K_zz assumption.

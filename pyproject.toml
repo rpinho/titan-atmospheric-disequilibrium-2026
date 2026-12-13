@@ -1,0 +1,23 @@
+[project]
+name = "titan-atmospheric-disequilibrium-2026"
+version = "1.0.0"
+description = "Independent multi-model Bayesian reanalysis of Titan's atmospheric H2, C2H2, and C2H6 vertical profiles for surface-sink biosignature hypotheses"
+readme = "README.md"
+license = { text = "MIT (code) / CC-BY-4.0 (documentation and data)" }
+authors = [
+  { name = "Ricardo Pinho" }
+]
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
